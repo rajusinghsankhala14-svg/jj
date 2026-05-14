@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>जोधपुर के 12 प्रसिद्ध पर्यटन स्थल - Jodhpur Tourism</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #ff6b6b, #4ecdc4);
+            min-height: 100vh;
+        }
+
+        .header {
+            background: rgba(0,0,0,0.8);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .header p {
+            font-size: 1.2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .places-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .place-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+
+        .place-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .place-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .place-card:hover .place-image {
+            transform: scale(1.1);
+        }
+
+        .place-content {
+            padding: 1.5rem;
+        }
+
+        .place-title {
+            font-size: 1.5rem;
+            color: #d63031;
+            margin-bottom: 0.5rem;
+        }
+
+        .place-desc {
+            color: #555;
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        .place-timing {
+            background: #ffeaa7;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        .visit-btn {
+            background: linear-gradient(45deg, #e17055, #d63031);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s;
+            display: block;
+            width: 100%;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .visit-btn:hover {
+            background: linear-gradient(45deg, #d63031, #e17055);
+            transform: scale(1.05);
+        }
+
+        .footer {
+            background: rgba(0,0,0,0.8);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            .places-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>🌟 जोधपुर के 12 प्रसिद्ध पर्यटन स्थल 🌟</h1>
+        <p>सूर्य नगरी का स्वागत है! नीले शहर के अनमोल रत्न</p>
+    </header>
+
+    <div class="container">
+        <div class="places-grid">
+            <!-- Mehrangarh Fort -->
+            <div class="place-card">
+                <img src="https://images.unsplash.com/photo-1572414874002-6b4f2b1dc6a8?w=400" alt="Mehrangarh Fort" class="place-image">
+                <div class="place-content">
+                    <h3 class="place-title">🏰 मेहरानगढ़ किला</h3>
+                    <p class="place-desc">जोधपुर का सबसे भव्य किला, 125 मीटर ऊंची पहाड़ी पर स्थित। राठौड़ राजपूतों का गौरव।</p>
+                    <div class="place-timing">⏰ सुबह 9:00 - शाम 5:00</div>
+                    <a href="#" class="visit-btn">अभी घूमने जाएं</a>
+                </div>
+            </div>
+
+            <!-- Umaid Bhawan Palace -->
+            <div class="place-card">
+                <img src="https://images.unsplash.com/photo-1580130684518-6f7d3a8b-0b71-4d4e-8e34-06e4789bafa0?w=400" alt="Umaid Bhawan" class="place-image">
+                <div class="place-content">
+                    <h3 class="place-title">👑 उमेद भवन पैलेस</h3>
+                    <p class="place-desc">दुनिया का सबसे बड़ा निजी पैलेस होटल। आर्ट डेको वास्तुकला का अनुपम उदाहरण।</p>
+                    <div class="place-timing">⏰ सुबह 9:00 - शाम 5:00</div>
+                    <a href="#" class="visit-btn">अभी घूमने जाएं</a>
+                </div>
+            </div>
+
+            <!-- Jaswant Thada -->
+            <div class="place-card">
+                <img src="https://images.unsplash.com/photo-1600433792800-9e52d3c664b9?w=400" alt="Jaswant Thada" class="place-image">
+                <div class="place-content">
+                    <h3 class="place-title">⚪ जसवंत थड़ा</h3>
+                    <p class="place-desc">सफेद संगमरमर का शानदार स्मारक। राजा जसवंत सिंह को समर्पित।</p>
+                    <div class="place-timing">⏰ सुबह 8:00 - शाम 5:00</div>
+                    <a href="#" class="visit-btn">अभी घूमने जाएं</a>
+                </div>
+            </div>
+
+            <!-- Clock Tower -->
+            <div class="place-card">
+                <img src="https://images.unsplash.com/photo-1600433792800-9e52d3c664b9?w=400" alt="Clock Tower" class="place-image">
+                <div class="place-content">
+                    <h3 class="place-title">🕰️ घंटाघर (साड़ी बाजार)</h3>
+                    <p class="place-desc">जोधपुर का हृदय स्थल। रंग-बिरंगे बाजार और स्ट्रीट फूड का स्वर्ग।</p>
+                    <div class="place-timing">⏰ 24 घंटे खुला</div>
+                    <a href="#" class="visit-btn">अभी घूमने जाएं</a>
+                </div>
+            </div>
+
+            <!-- Mandore Garden -->
+            <div class="place-card">
+                <img src="https://images.unsplash.com/photo-1572414874002-6b4f2b1dc6a8?w=400" alt="Mandore Garden" class="place-image">
+                <div class="place-content">
+                    <h3 class="place-title">🌳 मंडोर उद्यान</h3>
+                    <p class="place-desc">प्राचीन राजधानी मंडोर के शानदार चत्रियां और बगीचे।</p>
+                    <div class="place-timing">⏰ सुबह 8:00 - शाम 6:00</div>
+                    <a href="#" class="visit-btn">अभी घूमने जाएं</a>
+                </div>
+            </div>
+
+            <!-- Balsamand Lake -->
+            <div class="place-card">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400" alt="Balsamand Lake" class="place-image">
+                <div class="place-content">
+                    <h3 class="place-title">🌊 ब ALSAMAND झील</h3>
+                    <p class="place-desc">शांत झील और शानदार महल। सूर्यास्त का अद्भुत नजारा।</p>
+                    <div class="place-timing">⏰ सुबह 8:00 - शाम 7:00</div>
+                    <a href="#" class="visit-btn">अभी घूमने जाएं</a>
+                </div>
+            </div>
+
+            <!-- Rao Jodha Desert Rock Park -->
+            <div class="place-card">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400" alt="Desert Rock Park" class="place-image">
+                <div class="place-content">
+                    <h3 class="place-title">🏜️ राव जोधा रेगिस्तान रॉक पार्क</h3>
+                    <p class="place-desc">मेहरानगढ़ के नीचे जैव विविधता पार्क। ट्रेकिंग के शौकीनों के लिए।</p>
+                    <div class="place-timing">⏰ सुबह 8:00 - शाम 6:00</div>
+                    <a href="#" class="visit-btn">अभी घूमने जाएं</a>
+                </div>
+            </div>
+
+            <!-- Kaylana Lake -->
+            <div class="place-card">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400" alt="Kaylana Lake" class="place-image">
+                <div class="place-content">
+                    <h3 class="place-title">💧 कायलाना झील</h3>
+                    <p class="place-desc">पिकनिक और बोटिंग के लिए बेहतरीन स्थान।</p>
+                    <div class="place-timing">⏰ सुबह 9:00 - शाम 6:00</div>
+                    <a href="#" class="visit-btn">अभी घूमने जाएं</a>
+                </div>
+            </div>
+
+            <!-- Toorji Ka Jhalra -->
+            <div class="place-card">
+                <img src="https://images.unsplash.com/photo-1600433792800-9e52d3c664b9?w=400" alt="Toorji Ka Jhalra" class="place-image">
+                <div class="place-content">
+                    <h3 class="place-title">💦 तोरजी का झालरा</h3>
+                    <p class="place-desc">16वीं सदी का भव्य कुआं। वास्तुकला का चमत्कार।</p>
+                    <div class="place-timing">⏰ सुबह 8:00 - शाम 6:00</div>
+                    <a href="#" class="visit-btn">अभी घूमने जाएं</a>
+                </div>
+            </div>
+
+            <!-- Zenana Mahal -->
+            <div class="place-card">
+                <img src="https://images.unsplash.com/photo-1572414874002-6b4f2b1dc6a8?w=400" alt="Zenana Mahal" class="place-image">
+                <div class="place-content">
+                    <h3 class="place-title">👸 ज़ेनाना महल</h3>
+                    <p class="place-desc">मेहरानगढ़ के अंदर राजपूत राजमहल। महिलाओं का महल।</p>
+                    <div class="place-timing">⏰ मेहरानगढ़ के साथ</div>
+                    <a href="#" class="visit-btn">अभी घूमने जाएं</a>
+                </div>
+            </div>
+
+            <!-- Government Museum -->
+            <div class="place-card">
+                <img src="https://images.unsplash.com/photo-1578921831418-f7fd6d29d2ab?w=400" alt="Government Museum" class="place-image">
+                <div class="place-content">
+                    <h3 class="place-title">🏛️ गवर्नमेंट म्यूज़ियम</h3>
+                    <p class="place-desc">उमेद भवन में प्राचीन वस्तुओं का संग्रहालय।</p>
+                    <div class="place-timing">⏰ सुबह 10:00 - शाम 5:00</div>
+                    <a href="#" class="visit-btn">अभी घूमने जाएं</a>
+                </div>
+            </div>
+
+            <!-- Flying Fox -->
+            <div class="place-card">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400" alt="Flying Fox" class="place-image">
+                <div class="place-content">
+                    <h3 class="place-title">🪂 फ्लाइंग फॉक्स</h3>
+                    <p class="place-desc">मेहरानगढ़ से जोधपुर के ऊपर से ज़िपलाइन। थ्रिल का अनुभव।</p>
+                    <div class="place-timing">⏰ सुबह 9:00 - शाम 6:00</div>
+                    <a href="#" class="visit-btn">अभी घूमने जाएं</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>🌟 जोधपुर घूमने का आनंद लीजिए! सूर्य नगरी का स्वागत है 🌟<br>
+        <small>© 2024 Jodhpur Tourism Guide</small></p>
+    </footer>
+</body>
+</html>
